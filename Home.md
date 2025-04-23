@@ -17,7 +17,7 @@ A web application consists of the following:
 
 A container does the following:
 
-- implements "just enough" OS, only that which will be needed by the dependencies and the application. This virtualized "just enough" OS is the BASE of our container
+- implements "just enough" of an OS, only that which will be needed by the dependencies and the application. This virtualized "just enough" OS is the BASE of our container
 - Bundle application dependencies with the "just enough" OS container
 - Bundle application code with the "just enough" OS container
 
