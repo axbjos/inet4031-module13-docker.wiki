@@ -65,3 +65,56 @@ flask --app GeometryCalcWeb.py run
 <img width="478" alt="image" src="https://github.com/user-attachments/assets/8698487a-c130-478a-936b-65b9183bc9e4" />
 
 
+# LAB 2 - STEP 1 - SUBMISSION ITEM #4
+
+Submit two screen shots:
+
+- Screen shot of the Geometry App home page.
+- Select Cylinder from the home page and run a sample calculation. Take and submit a screenshot of this as well.
+
+# LAB 3 - STEP 2 - SUBMISSION ITEM #5
+
+You are now on your own....
+
+Enough with the detailed instructions!
+
+Get familiar with the operation of the Geometry Application.
+
+Look through the code.
+
+I'm not going to tell you step-by-step what's going on here. You need to figure it out.
+
+As mentioned earlier in the semester, the ability to look at code, even very unfamiliar code, and get an idea of how it "kinda works" is an important skill.
+
+**What To Do for SUBMISSION ITEM #5**
+
+Right now the app is only "fully" implemented for calculating the volume of a cylinder.
+
+Look at the .py and .html files for calculating the volume of a Sphere.  They are incomplete.
+
+Your task is to look at the cylinder code and make the sphere code work in a similar fashion.
+
+You will need to do the following:
+
+- Verify the "sphereForm" function in GeometryCalcWeb.py is complete and working.
+- Add the necessary code to sphere.py so it works similar to cylinder.py
+- Add the necessary code to sphere.html so it works and looks similar to cylinder.html
+- Update the spheretest.py "Unit Testing" file so that we can run 3 automated tests to ensure that sphere.py is calculating the volumes of spheres correctly.
+
+**What to Submit for SUBMISSION ITEM #5**
+
+- Screenshot of the sphere route web page in a browser. Put in sample data and show it displaying a volume calculation result.
+- Screenshot of you running the sphere.py code as a standalone program. It should show the menu and a successful calculation.
+- Screenshot showing you run the unit tests showing all tests passed.
+
+**Finally**
+
+Create a new GitHub repository.  Name it whatever you want.  "inet4031-geometry-app" might be good.  Make sure it has a nice README.  Make sure it creates the repo with a .gitignore file.  Select Python.  Python often creates lots of stuff we don't see and we don't want that to be a part of the repo.
+
+Clone this repository to your Mac or Windows computer.
+
+Copy all the files (and the template directory) we've been working on in this step (the instructor's repo that you cloned) and into your repo.  Don't include the .venv directory.
+
+Commit your local repo and push it to GitHub.
+
+Submit your repo link in the document.
