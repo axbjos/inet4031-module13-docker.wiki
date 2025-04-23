@@ -65,14 +65,14 @@ flask --app GeometryCalcWeb.py run
 <img width="478" alt="image" src="https://github.com/user-attachments/assets/8698487a-c130-478a-936b-65b9183bc9e4" />
 
 
-# LAB 2 - STEP 1 - SUBMISSION ITEM #4
+# LAB 2 - STEP 1 - SUBMISSION ITEM #5
 
 Submit two screen shots:
 
 - Screen shot of the Geometry App home page.
 - Select Cylinder from the home page and run a sample calculation. Take and submit a screenshot of this as well.
 
-# LAB 3 - STEP 2 - SUBMISSION ITEM #5
+# LAB 3 - STEP 2 - SUBMISSION ITEM #6
 
 You are now on your own....
 
