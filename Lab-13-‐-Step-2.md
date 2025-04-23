@@ -140,17 +140,17 @@ Browse the website by putting that URL into your browser:
 
 <img width="728" alt="image" src="https://github.com/user-attachments/assets/8f2c8883-fb19-49d1-a6e1-0a820877fc7b" />
 
-# LAB 13 - STEP 2 - SUBMISSION ITEM #1
+# LAB 13 - STEP 2 - SUBMISSION ITEM #2
 
 Submit a screenshot of your running simple Flask web page.
 
 Answer the following Questions
 
-Question 1 - Why did Flask say to use 127.0.0.1 as the ip address?
-Question 2 - Why did Flask run the webserver on port 5000 versus the standard port 80?
-Question 3 - When you browsed 127.0.0.1 how did Flask know what web page to generate?
+# Question 1 - Why did Flask say to use 127.0.0.1 as the ip address?
+# Question 2 - Why did Flask run the webserver on port 5000 versus the standard port 80?
+# Question 3 - When you browsed 127.0.0.1 how did Flask know what web page to generate?
 
-# LAB 13 - Step 2 - SUBMISSION ITEM #2
+# LAB 13 - Step 2 - SUBMISSION ITEM #3
 
 Update the hello.py file.
 
@@ -166,7 +166,7 @@ Then restart it.
 
 Refresh the web page and submit a screenshot showing the newly added text.
 
-# LAB 13 - Step 2 - SUBMISSION ITEM #3
+# LAB 13 - Step 2 - SUBMISSION ITEM #4
 
 Add another route.
 
@@ -207,5 +207,5 @@ Then click the "Home" link to go back the main page.
 
 Just submit the home page and about page screenshots.
 
-**Question 4** - Explain what you just did and why the code is doing what it is doing.
+# Question 4 - Explain what you just did and why the code is doing what it is doing.
 
