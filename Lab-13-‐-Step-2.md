@@ -150,6 +150,62 @@ Question 1 - Why did Flask say to use 127.0.0.1 as the ip address?
 Question 2 - Why did Flask run the webserver on port 5000 versus the standard port 80?
 Question 3 - When you browsed 127.0.0.1 how did Flask know what web page to generate?
 
+# LAB 13 - Step 2 - SUBMISSION ITEM #2
 
+Update the hello.py file.
 
+Make a change to the HTML code returned in the "hello" function.  Add another paragraph tag like this:
+
+```
+return "<p>Hello, World!</p><p>I really like instructor Joe. He taught me so much, I should appreciate him more.</p>"
+```
+
+Stop the server using CONTROL-C
+
+Then restart it.
+
+Refresh the web page and submit a screenshot showing the newly added text.
+
+# LAB 13 - Step 2 - SUBMISSION ITEM #3
+
+Add another route.
+
+Modify the code so it looks like this (pay attention to the quotation marks used):
+
+```
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route("/")
+def hello_world():
+    return '<p>Hello, World!</p><p>I really like instructor Joe. He taught me so much. I should appreciate him more.</p><a href="/aboutme">About Me</a>'
+
+@app.route("/aboutme")
+def about_me():
+    return '<p>I am a student at the University of Minnesota.  Welcome to my Flask Website!</p><a href="/">Home</a>'
+
+```
+
+Same the modified hello.py file.
+
+Stop the server using CONTROL-C
+
+Restart the Server.
+
+Take and submit screenshots of what you see.  They should look like this:
+
+Home page:
+
+<img width="623" alt="image" src="https://github.com/user-attachments/assets/cdefcfe0-570d-46c3-abf3-51bc41edbef4" />
+
+Click on the "About" link and you should get:
+
+<img width="644" alt="image" src="https://github.com/user-attachments/assets/06edc696-60c8-4a0f-a411-113848464a30" />
+
+Then click the "Home" link to go back the main page.
+
+Just submit the home page and about page screenshots.
+
+**Question 4** - Explain what you just did and why the code is doing what it is doing.
 
