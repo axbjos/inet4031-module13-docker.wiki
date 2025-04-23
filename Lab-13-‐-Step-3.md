@@ -34,4 +34,34 @@ Notice that there is a sub-directory named "templates"   List the contents of te
 
 ## Open Up the Geometry App in Visual Studio Code
 
+Open up the folder in VS Code. GeometryCalcWeb.py is the "main" application file.
+
+<img width="1193" alt="image" src="https://github.com/user-attachments/assets/52879fa8-c15d-411a-9e7b-b9fc1acea35f" />
+
+## Run the Geometry App and Try It Out
+
+Run the app.
+
+Go back to your terminal prompt where you are in the inet4031-geometryapp-flask directory.
+
+Remember that back in Step 2 we did not install Flask system-wide.  We installed it in an "Environment" so that it wouldn't impact other installed Python modules.  Let's do the same thing here:
+
+Create a Virtual Environment.  Use the instruction provided here:
+
+https://flask.palletsprojects.com/en/stable/installation/#virtual-environments
+
+Or go back and look at Step 2.
+
+Here is the instructor's example using Windows:
+
+<img width="940" alt="image" src="https://github.com/user-attachments/assets/1091ba0e-9138-453b-9549-53f949c7622b" />
+
+Let'r rip tater chip:
+
+```
+flask --app GeometryCalcWeb.py run
+```
+
+<img width="478" alt="image" src="https://github.com/user-attachments/assets/8698487a-c130-478a-936b-65b9183bc9e4" />
+
 
