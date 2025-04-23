@@ -159,7 +159,7 @@ We start getting a little bit outside the scope of the course when talking about
 
 Databases are sometimes containerized. Sometimes not.  An application might have a containerized web "frontend" like we just build here, while the database might still be running non-containerized on Virtual Machines or even directly on hardware.
 
-LAB 13 - STEP 1 - SUBMISSION ITEM #1
+# LAB 13 - STEP 1 - SUBMISSION ITEM #1
 
 Submit the following screenshots by putting them into a Word or Google Doc that you will share with the instructor.
 
