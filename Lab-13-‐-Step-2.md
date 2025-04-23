@@ -187,7 +187,7 @@ def about_me():
 
 ```
 
-Same the modified hello.py file.
+Save the modified hello.py file.
 
 Stop the server using CONTROL-C
 
