@@ -34,7 +34,7 @@ Add a Dockerfile with the following code:
 ```
 #dockerfile for flask calculator app
 
-FROM python:3.8-slim-buster
+FROM python:3.8-slim
 RUN apt-get update -y
 
 EXPOSE 5000
